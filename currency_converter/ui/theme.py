@@ -1,8 +1,8 @@
 """Colors and sizes shared by all user interface components."""
 
 WINDOW_BACKGROUND = "#0d1122"
-CARD_BACKGROUND = "#151a30"
-CARD_BORDER = "#2a3050"
+CARD_BACKGROUND = "#0d1122"
+CARD_BORDER = "#0d1122"
 
 FIELD_BACKGROUND = "#1b2038"
 FIELD_BORDER = "#2f3656"
