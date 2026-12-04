@@ -1,5 +1,3 @@
-"""Application entry point: `python -m currency_converter`."""
-
 from currency_converter.providers import FrankfurterRateProvider
 from currency_converter.ui.main_window import ConverterWindow
 
