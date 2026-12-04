@@ -116,7 +116,7 @@ class ConverterWindow(ctk.CTk):
         row.grid_columnconfigure(0, weight=1, uniform="selector")
         row.grid_columnconfigure(2, weight=1, uniform="selector")
 
-        self._source_selector = CurrencySelector(row, initial_currency=Currency.DKK)
+        self._source_selector = CurrencySelector(row, initial_currency=Currency.EUR)
         self._source_selector.grid(row=0, column=0, sticky="ew")
 
         self._swap_button = ctk.CTkButton(
@@ -135,7 +135,7 @@ class ConverterWindow(ctk.CTk):
         )
         self._swap_button.grid(row=0, column=1, padx=6)
 
-        self._target_selector = CurrencySelector(row, initial_currency=Currency.EUR)
+        self._target_selector = CurrencySelector(row, initial_currency=Currency.DKK)
         self._target_selector.grid(row=0, column=2, sticky="ew")
 
     def _build_convert_button(self, parent) -> None:
