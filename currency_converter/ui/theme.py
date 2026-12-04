@@ -1,0 +1,24 @@
+"""Colors and sizes shared by all user interface components."""
+
+WINDOW_BACKGROUND = "#0d1122"
+CARD_BACKGROUND = "#151a30"
+CARD_BORDER = "#2a3050"
+
+FIELD_BACKGROUND = "#1b2038"
+FIELD_BORDER = "#2f3656"
+FIELD_HOVER = "#242a48"
+
+TEXT_PRIMARY = "#e8eaf6"
+TEXT_MUTED = "#8b92b3"
+
+ACCENT = "#6c7cff"
+GRADIENT_START = "#007fff"
+GRADIENT_END = "#007fff"
+
+STATUS_SUCCESS = "#4cd07d"
+STATUS_PENDING = "#f5b942"
+STATUS_ERROR = "#ff6b6b"
+
+CARD_RADIUS = 28
+FIELD_RADIUS = 16
+FIELD_HEIGHT = 56
