@@ -1,6 +1,6 @@
 # Currency converter
 
-This is a small home project i made. The program simply converts the currency.
+This is a small home project I made. The program simply converts currency.
 
 ## How to run
 You can either run the program in run.sh (if you have macOS) or copy the commands below and paste it in the terminal.
