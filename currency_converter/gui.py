@@ -15,12 +15,13 @@ class ConverterWindow(tk.Tk):
         super().__init__()
         self.title("Currency Converter")
         self.resizable(False, False)
+        self.minsize(100, 200)
 
         self._rate_provider = rate_provider
         self._converter: Optional[CurrencyConverter] = None
         self._amount_var = tk.StringVar(value="100")
-        self._source_var = tk.StringVar(value=Currency.DKK.value)
-        self._target_var = tk.StringVar(value=Currency.EUR.value)
+        self._source_var = tk.StringVar(value=Currency.EUR.value)
+        self._target_var = tk.StringVar(value=Currency.DKK.value)
         self._result_var = tk.StringVar()
         self._status_var = tk.StringVar()
 
@@ -28,7 +29,7 @@ class ConverterWindow(tk.Tk):
         self.after(100, self._refresh_rates)
 
     def _build_layout(self) -> None:
-        frame = ttk.Frame(self, padding=16)
+        frame = ttk.Frame(self, padding="250")
         frame.grid()
 
         ttk.Label(frame, text="Amount").grid(row=0, column=0, columnspan=3, sticky="w")
